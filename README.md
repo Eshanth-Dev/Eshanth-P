@@ -36,18 +36,13 @@ C Developer | DSA Enthusiast | Problem Solving
 ---
 
 ## 📊 GitHub Stats
-![Eshanth's GitHub stats](https://github-readme-stats.vercel.app/api?username=Eshanth-P&show_icons=true&theme=tokyonight)
-
----
-
-## 🔥 Streak Stats
-![GitHub Streak](https://streak-stats.demolab.com?user=Eshanth-P&theme=tokyonight)
+![Eshanth's GitHub stats]
 
 ---
 
 ## 📫 Connect With Me
-- 💼 LinkedIn: _add your link here_
-- 📧 Email: _add your email here_
+- 💼 LinkedIn: https://www.linkedin.com/in/eshanth-p/
+- 📧 Email: eshanth718@gmail.com
 
 ---
 
